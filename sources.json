@@ -1,0 +1,6 @@
+[
+  {
+    "id": "nodetoolbox",
+    "urlPattern": "https://nodesub.nodetoolbox.net/{YYYY}/{MM}/nodetoolbox-{YYYYMMDD}.yaml"
+  }
+]
